@@ -26,6 +26,8 @@ Atuo no desenvolvimento Back-end e Full Stack, trabalhando também com bancos de
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
 <img src="https://img.shields.io/badge/Slim-719E40?style=flat-square&logo=slim&logoColor=white" alt="Slim">
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21">
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 4">
 </p>
 
 <p><strong>Frontend</strong><br>
@@ -66,6 +68,13 @@ Atuo no desenvolvimento Back-end e Full Stack, trabalhando também com bancos de
 
 ### 🚀 Projetos em destaque
 
+#### [Wallet API](https://github.com/jfelisberto/wallet-api)
+Projeto de estudos em Java 21 e Spring Boot 4 para construção de uma API REST de gestão de contas, usuários e transferências financeiras. Utiliza Oracle Database em ambiente Docker, Spring Data JPA/Hibernate e Flyway para versionamento do schema.
+
+O projeto aplica arquitetura em camadas, DTOs com Java records e Bean Validation, auditoria com JPA Auditing, controle de versão otimista, exclusão lógica e tratamento global de erros com ProblemDetail (RFC 7807).
+
+**Tecnologias documentadas:** Java 21, Spring Boot 4, Spring Web MVC, Spring Data JPA, Hibernate, Oracle Database 23ai, Flyway, Docker e Maven Wrapper.
+
 #### [JW Agenda](https://github.com/jfelisberto/jw_agenda)
 Aplicação de agenda de contatos com API REST, desenvolvida com Laravel 8 e Vue.js 2.6. Inclui consulta de CEP e consulta de CNPJ para auxiliar o preenchimento de endereços. O README do projeto documenta os requisitos e a configuração local.
 
@@ -85,7 +94,7 @@ Aplicação de e-commerce demonstrativa com cadastro e consulta de produtos e fl
 
 Tenho explorado o desenvolvimento assistido por IA como ferramenta de produtividade, especialmente no apoio à arquitetura de software, implementação de funcionalidades e testes automatizados.
 
-Minha base profissional está no ecossistema PHP, mas mantenho contato com JavaScript e TypeScript e tenho facilidade para estudar e implementar novas linguagens, frameworks e ferramentas conforme a necessidade do projeto.
+Minha experiência profissional está concentrada no ecossistema PHP. Também mantenho contato com JavaScript e TypeScript e, como parte do aprendizado contínuo, estou estudando Java 21 e Spring Boot 4 por meio do projeto Wallet API.
 
 ### 🎓 Formação
 
@@ -110,7 +119,7 @@ I work across Backend and Full Stack development, with additional experience in 
 
 ### 🧰 Technologies
 
-**Backend:** PHP, Laravel, Slim PHP, Node.js.  
+**Backend:** PHP, Laravel, Slim PHP, Node.js; Java 21 e Spring Boot 4 em projeto de estudos.  
 **Frontend:** JavaScript, TypeScript, React, Next.js, Vue.js, jQuery.  
 **Databases & cache:** MySQL, PostgreSQL, MariaDB, MongoDB, Redis.  
 **Cloud & DevOps:** AWS, Docker, Linux, Apache, Git, Jenkins.  
@@ -126,7 +135,7 @@ I work across Backend and Full Stack development, with additional experience in 
 
 ### 🚀 Featured projects
 
-- [JW Agenda](https://github.com/jfelisberto/jw_agenda) — Contact management application with a REST API, built with Laravel 8 and Vue.js 2.6. Includes CEP and CNPJ lookup integrations.
+- [Wallet API](https://github.com/jfelisberto/wallet-api) — Study project: REST API for accounts, users, and financial transfers, built with Java 21 and Spring Boot 4. Uses Oracle Database, Spring Data JPA/Hibernate, Flyway, and Docker.\n- [JW Agenda](https://github.com/jfelisberto/jw_agenda) — Contact management application with a REST API, built with Laravel 8 and Vue.js 2.6. Includes CEP and CNPJ lookup integrations.
 - [JW Sorteio](https://github.com/jfelisberto/jw_sorteio) — Match management and team-drawing application built with Laravel 8.
 - [JW Shop](https://github.com/jfelisberto/jw_shop) — PHP e-commerce demonstration application using Smarty Template and MySQL.
 
@@ -134,7 +143,7 @@ I work across Backend and Full Stack development, with additional experience in 
 
 I have been exploring AI-assisted software development to support software architecture, feature implementation, and automated testing.
 
-My professional foundation is in the PHP ecosystem, while I continue expanding my knowledge of JavaScript, TypeScript, and other technologies. I value continuous learning and practical problem-solving.
+My professional experience is primarily in the PHP ecosystem. As part of my continuous learning, I am studying Java 21 and Spring Boot 4 through the Wallet API project, while continuing to expand my knowledge of JavaScript, TypeScript, and other technologies.
 
 ### 🎓 Education
 
