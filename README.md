@@ -1,187 +1,152 @@
 # Olá! Eu sou Juliano Felisberto 👋
 
-### Desenvolvedor Full Stack PHP/Laravel
+### Desenvolvedor Back-end PHP/Laravel Sênior | Full Stack Developer
 
-🇧🇷 Português | 🇺🇸 English
+<p>
+  <a href="https://linkedin.com/in/jfelisberto"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/jfelisberto"><img src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-🇧🇷 Português
-
-Sobre mim
-
-Sou profissional de Tecnologia da Informação desde 2004 e desenvolvedor de sistemas web desde 2010, com especialização em PHP, Laravel, APIs REST, integração de sistemas, automação de processos e modernização de aplicações legadas.
-
-Minha experiência abrange desenvolvimento Back-end e Full Stack, arquitetura de aplicações, bancos de dados, infraestrutura e serviços em nuvem.
-
-Tenho perfil autodidata, facilidade para aprender novas tecnologias e autonomia para transformar novos conhecimentos em soluções práticas.
-
-## 🛠️ Tecnologias e ferramentas
-
-### Backend
-- PHP
-- Laravel
-- Slim PHP
-- Node.js
-- NestJS
-- APIs REST / RESTful
-- Swagger
-
-### Frontend
-- JavaScript
-- TypeScript
-- React
-- Next.js
-- jQuery
-- Bootstrap
-- HTML5 / CSS3
-
-### Bancos de dados e cache
-- MySQL
-- PostgreSQL
-- MariaDB
-- MongoDB
-- Firebird
-- Redis
-
-### Cloud, DevOps e infraestrutura
-- AWS (EC2, ECS, S3, CloudWatch)
-- Docker
-- Linux
-- Apache
-- Redis
-- Jenkins
-- Git / GitHub / GitLab
-
-### Arquitetura e desenvolvimento
-- Integração entre sistemas
-- Filas e processamento assíncrono
-- Amazon SQS
-- Automação de processos
-- Refatoração e modernização de sistemas legados
-- Otimização de consultas SQL
-- Integração com APIs de terceiros
-
-### Inteligência Artificial
-- APIs de LLMs
-- Desenvolvimento assistido por IA
-- Uso de IA no apoio à arquitetura e implementação de software
-- Exploração de agentes e automação inteligente
+**Navegação / Language:** [🇧🇷 Português](#português) · [🇺🇸 English](#english)
 
 ---
 
-💼 Experiência e resultados
+## Português
 
-Desenvolvimento de API REST para integração com ERPs, reduzindo em 35% a intervenção manual em processos anteriormente realizados por importação e exportação de arquivos.
+### Sobre mim
 
-Implementação de Redis Cache, reduzindo o tempo de resposta de consultas de 75 para 48 segundos, em operações com aproximadamente 11 mil registros.
+Sou profissional de Tecnologia da Informação desde 2004 e desenvolvedor de sistemas web desde 2010. Minha experiência é concentrada em PHP, Laravel, Slim PHP, APIs REST, integração entre sistemas, automação de processos e modernização de aplicações legadas.
 
-Modernização de sistemas legados utilizando PHP, Slim, TypeScript, React e Next.js.
+Atuo no desenvolvimento Back-end e Full Stack, trabalhando também com bancos de dados, infraestrutura, containers e serviços em nuvem. Tenho perfil autodidata, facilidade para aprender novas tecnologias e autonomia para transformar conhecimento em soluções práticas.
 
-Implementação de filas Laravel, Amazon SQS, robôs de automação e tarefas agendadas.
+### 🧰 Tecnologias e ferramentas
 
-Integração com APIs externas, serviços fiscais, plataformas de pagamento e serviços de consulta de produtos.
+<p><strong>Backend</strong><br>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+<img src="https://img.shields.io/badge/Slim-719E40?style=flat-square&logo=slim&logoColor=white" alt="Slim">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+</p>
 
-🚀 Projetos em destaque
+<p><strong>Frontend</strong><br>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
+<img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery">
+</p>
 
-1. JW Sorteio
+<p><strong>Banco de dados e cache</strong><br>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+</p>
 
-Aplicação para sorteio de times desenvolvida com Laravel.
+<p><strong>Cloud, DevOps e infraestrutura</strong><br>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
+</p>
 
-Tecnologia identificada: PHP / Laravel.
+**Práticas e competências:** APIs REST, integração com ERPs e serviços externos, filas e processamento assíncrono, Amazon SQS, automação, otimização SQL, refatoração, sustentação e modernização de sistemas legados.
 
+### 💼 Experiência e resultados
 
-2. JW Agenda
+- Desenvolvimento de API REST para integração com ERPs, reduzindo em **35% a intervenção manual** em processos anteriormente realizados por importação e exportação de arquivos.
+- Implementação de cache com Redis, reduzindo o tempo de resposta de uma consulta com aproximadamente 11 mil registros de **75 para 48 segundos**.
+- Modernização de aplicações legadas utilizando PHP, Slim, TypeScript, React e Next.js.
+- Implementação de filas Laravel, Amazon SQS, robôs de automação e tarefas agendadas.
+- Integração com APIs externas, serviços fiscais, plataformas de pagamento e serviços de consulta de produtos.
 
-Aplicação de agenda de contatos com API REST, utilizando Laravel e Vue.js.
+### 🚀 Projetos em destaque
 
-Tecnologias identificadas: PHP / Laravel / Vue.js / API REST.
+#### [JW Agenda](https://github.com/jfelisberto/jw_agenda)
+Aplicação de agenda de contatos com API REST, desenvolvida com Laravel 8 e Vue.js 2.6. Inclui consulta de CEP e consulta de CNPJ para auxiliar o preenchimento de endereços. O README do projeto documenta os requisitos e a configuração local.
 
+**Tecnologias documentadas:** PHP 7.4, Laravel 8, Vue.js 2.6, Bootstrap, MySQL/MariaDB, Composer e npm.
 
-3. JW Shop
+#### [JW Sorteio](https://github.com/jfelisberto/jw_sorteio)
+Sistema para organização de partidas e sorteio de times. Permite cadastrar jogadores, criar partidas, convidar participantes, registrar confirmações e realizar o sorteio quando há participantes suficientes para formar pelo menos dois times.
 
-Aplicação simples de e-commerce utilizando Smarty Template.
+**Tecnologias documentadas:** Laravel 8, PHP, Composer e npm.
 
-Tecnologia identificada: PHP / Smarty Template.
+#### [JW Shop](https://github.com/jfelisberto/jw_shop)
+Aplicação de e-commerce demonstrativa com cadastro e consulta de produtos e fluxo de acesso para testes. O repositório inclui instruções para configurar o banco MySQL e importar a estrutura inicial.
+
+**Tecnologias documentadas:** PHP, Smarty Template e MySQL.
+
+### 🤖 Inteligência Artificial e aprendizado contínuo
+
+Tenho explorado o desenvolvimento assistido por IA como ferramenta de produtividade, especialmente no apoio à arquitetura de software, implementação de funcionalidades e testes automatizados.
+
+Minha base profissional está no ecossistema PHP, mas mantenho contato com JavaScript e TypeScript e tenho facilidade para estudar e implementar novas linguagens, frameworks e ferramentas conforme a necessidade do projeto.
+
+### 🎓 Formação
+
+**Engenharia de Software** — ETEP Centro Universitário  
+Início: setembro de 2026.
+
+### 📫 Contato
+
+- LinkedIn: [linkedin.com/in/jfelisberto](https://linkedin.com/in/jfelisberto)
+- GitHub: [github.com/jfelisberto](https://github.com/jfelisberto)
+- E-mail: [julianoeloi1@gmail.com](mailto:julianoeloi1@gmail.com)
 
 ---
 
-🤖 Inteligência Artificial e aprendizado contínuo
+## English
 
-Tenho explorado o desenvolvimento assistido por IA como ferramenta de produtividade, utilizando recursos de inteligência artificial para apoiar decisões de arquitetura, implementação de funcionalidades e testes automatizados.
+### About me
 
-Acredito que um bom desenvolvedor precisa estar em constante evolução. Minha base profissional está no ecossistema PHP, mas tenho facilidade para aprender e implementar novas linguagens, frameworks e tecnologias.
+I am an IT professional since 2004 and a web software developer since 2010. My main areas of expertise are PHP, Laravel, Slim PHP, REST APIs, system integrations, process automation, and legacy application modernization.
 
-🎓 Formação
+I work across Backend and Full Stack development, with additional experience in databases, infrastructure, containers, and cloud services. I am self-taught, adaptable, and comfortable learning new technologies and turning that knowledge into practical solutions.
 
-Engenharia de Software — ETEP Centro Universitário
-2026 – 2031 (previsão de conclusão)
+### 🧰 Technologies
 
-📫 Contato
+**Backend:** PHP, Laravel, Slim PHP, Node.js.  
+**Frontend:** JavaScript, TypeScript, React, Next.js, Vue.js, jQuery.  
+**Databases & cache:** MySQL, PostgreSQL, MariaDB, MongoDB, Redis.  
+**Cloud & DevOps:** AWS, Docker, Linux, Apache, Git, Jenkins.  
+**Engineering practices:** REST APIs, ERP integrations, asynchronous processing, Amazon SQS, automation, SQL optimization, refactoring, and legacy modernization.
 
-LinkedIn: https://linkedin.com/in/jfelisberto
+### 💼 Professional highlights
 
-GitHub: https://github.com/jfelisberto
+- Developed a REST API for ERP integrations, reducing manual operator intervention by **35%**.
+- Implemented Redis caching, reducing response time from **75 to 48 seconds** for a query involving approximately 11,000 records.
+- Modernized legacy applications using PHP, Slim, TypeScript, React, and Next.js.
+- Implemented Laravel queues, Amazon SQS, automated jobs, and scheduled tasks.
+- Integrated third-party APIs, fiscal services, payment platforms, and product data services.
 
-E-mail: julianoeloi1@gmail.com
+### 🚀 Featured projects
 
-🇺🇸 English
+- [JW Agenda](https://github.com/jfelisberto/jw_agenda) — Contact management application with a REST API, built with Laravel 8 and Vue.js 2.6. Includes CEP and CNPJ lookup integrations.
+- [JW Sorteio](https://github.com/jfelisberto/jw_sorteio) — Match management and team-drawing application built with Laravel 8.
+- [JW Shop](https://github.com/jfelisberto/jw_shop) — PHP e-commerce demonstration application using Smarty Template and MySQL.
 
-About me
+### 🤖 Continuous learning
 
-I am an IT professional since 2004 and a web software developer since 2010, specializing in PHP, Laravel, REST APIs, system integrations, process automation, and legacy application modernization.
+I have been exploring AI-assisted software development to support software architecture, feature implementation, and automated testing.
 
-My background includes Backend and Full Stack development, application architecture, databases, infrastructure, and cloud services.
+My professional foundation is in the PHP ecosystem, while I continue expanding my knowledge of JavaScript, TypeScript, and other technologies. I value continuous learning and practical problem-solving.
 
-I am a self-taught professional with strong adaptability and the ability to learn new technologies and turn that knowledge into practical solutions.
+### 🎓 Education
 
-🛠️ Technologies
+**Software Engineering** — ETEP University Center  
+Started in September 2026.
 
-Backend: PHP, Laravel, Slim PHP, Node.js.
+### 📫 Contact
 
-Frontend: JavaScript, TypeScript, React, Next.js, jQuery, Bootstrap.
+- LinkedIn: [linkedin.com/in/jfelisberto](https://linkedin.com/in/jfelisberto)
+- GitHub: [github.com/jfelisberto](https://github.com/jfelisberto)
+- Email: [julianoeloi1@gmail.com](mailto:julianoeloi1@gmail.com)
 
-Databases: MySQL, PostgreSQL, MariaDB, MongoDB, Redis.
+---
 
-Cloud & DevOps: AWS, Docker, Linux, Apache, Jenkins.
-
-Development: REST APIs, system integrations, automation, asynchronous processing, and legacy modernization.
-
-💼 Professional highlights
-
-Developed a REST API for ERP integrations, reducing manual operator intervention by 35%.
-
-Implemented Redis caching, reducing query response time from 75 to 48 seconds for approximately 11,000 records.
-
-Modernized legacy applications using PHP, Slim, TypeScript, React, and Next.js.
-
-Implemented Laravel queues, Amazon SQS, automated jobs, and scheduled tasks.
-
-Integrated third-party APIs and external business services.
-
-🚀 Featured projects
-
-JW Sorteio — Team drawing application built with Laravel.
-
-JW Agenda — Contact management application using Laravel, Vue.js, and REST API.
-
-JW Shop — Simple e-commerce application using Smarty Template.
-
-🤖 Continuous learning
-
-I strongly believe in continuous learning and professional development. My main expertise is in the PHP ecosystem, but I also work with JavaScript and TypeScript technologies and continuously explore new frameworks, tools, and development practices.
-
-I have also been exploring AI-assisted software development, especially for architecture decisions, implementation, and automated testing.
-
-🎓 Education
-
-Software Engineering — ETEP University Center
-2026 – 2031 (Expected graduation)
-
-📫 Contact
-
-LinkedIn: https://linkedin.com/in/jfelisberto
-
-GitHub: https://github.com/jfelisberto
-
-Email: julianoeloi1@gmail.com
-
-⭐ Thanks for visiting my profile!
+⭐ Obrigado pela visita! / Thanks for visiting my profile!
