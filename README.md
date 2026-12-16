@@ -28,6 +28,10 @@ Atuo no desenvolvimento Back-end e Full Stack, trabalhando também com bancos de
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21">
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 4">
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate">
+<img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway">
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven">
+</p>
 </p>
 
 <p><strong>Frontend</strong><br>
@@ -43,6 +47,8 @@ Atuo no desenvolvimento Back-end e Full Stack, trabalhando também com bancos de
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB">
+<img src="https://img.shields.io/badge/Oracle_Database_23ai-F80000?style=flat-square&logo=databricks&logoColor=white" alt="Oracle Database 23ai">
+<img src="https://img.shields.io/badge/Firebird-E65100?style=flat-square" alt="Firebird">
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
 </p>
@@ -119,9 +125,9 @@ I work across Backend and Full Stack development, with additional experience in 
 
 ### 🧰 Technologies
 
-**Backend:** PHP, Laravel, Slim PHP, Node.js; Java 21 e Spring Boot 4 em projeto de estudos.  
+**Backend:** PHP, Laravel, Slim PHP, Node.js; Java 21, Spring Boot 4, Hibernate, Flyway, Maven in a study project.  
 **Frontend:** JavaScript, TypeScript, React, Next.js, Vue.js, jQuery.  
-**Databases & cache:** MySQL, PostgreSQL, MariaDB, MongoDB, Redis.  
+**Databases & cache:** MySQL, PostgreSQL, MariaDB, Oracle Database 23, Firebird, MongoDB, Redis.  
 **Cloud & DevOps:** AWS, Docker, Linux, Apache, Git, Jenkins.  
 **Engineering practices:** REST APIs, ERP integrations, asynchronous processing, Amazon SQS, automation, SQL optimization, refactoring, and legacy modernization.
 
@@ -135,7 +141,8 @@ I work across Backend and Full Stack development, with additional experience in 
 
 ### 🚀 Featured projects
 
-- [Wallet API](https://github.com/jfelisberto/wallet-api) — Study project: REST API for accounts, users, and financial transfers, built with Java 21 and Spring Boot 4. Uses Oracle Database, Spring Data JPA/Hibernate, Flyway, and Docker.\n- [JW Agenda](https://github.com/jfelisberto/jw_agenda) — Contact management application with a REST API, built with Laravel 8 and Vue.js 2.6. Includes CEP and CNPJ lookup integrations.
+- [Wallet API](https://github.com/jfelisberto/wallet-api) — Study project: REST API for accounts, users, and financial transfers, built with Java 21 and Spring Boot 4. Uses Oracle Database, Spring Data JPA/Hibernate, Flyway, and Docker.
+- [JW Agenda](https://github.com/jfelisberto/jw_agenda) — Contact management application with a REST API, built with Laravel 8 and Vue.js 2.6. Includes CEP and CNPJ lookup integrations.
 - [JW Sorteio](https://github.com/jfelisberto/jw_sorteio) — Match management and team-drawing application built with Laravel 8.
 - [JW Shop](https://github.com/jfelisberto/jw_shop) — PHP e-commerce demonstration application using Smarty Template and MySQL.
 
