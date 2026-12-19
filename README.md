@@ -1,6 +1,6 @@
 # Olá! Eu sou Juliano Felisberto 👋
 
-### Desenvolvedor Back-end PHP/Laravel Sênior | Full Stack Developer
+### Desenvolvedor Full Stack PHP/Laravel | Full Stack Developer
 
 <p>
   <a href="https://linkedin.com/in/jfelisberto"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
